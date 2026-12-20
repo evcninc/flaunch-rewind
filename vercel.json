@@ -1,0 +1,1 @@
+{"rewrites": [{"source": "/auth/callback", "destination": "/api/auth/callback"}, {"source": "/flaunch-api/:path*", "destination": "https://api-v2.flayerlabs.xyz/:path*"}]}
